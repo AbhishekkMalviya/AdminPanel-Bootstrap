@@ -6,10 +6,6 @@ use Config\Paths;
 /*
  *---------------------------------------------------------------
  * CHECK PHP VERSION
- * 
- i have some files (index.html, authentication-login.html, authentication-register.html, icon-tabler.html, sample-page.html, ui-alerts.html
- ui-buttons.html, ui-card.html, ui-forms.html, ui-typography.html) i have to create a view in ci4 and eleminate the repetative code and then divide file in components like header, footer,sidebar
- and then call from a main file and through ci4 php spark server command what should i do manipulate each and every file define folder structure, and call them on one page. for your convinence i am giving all code in one file and naming it admin-dashboard.txt 
  *---------------------------------------------------------------
  */
 
